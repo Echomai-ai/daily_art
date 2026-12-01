@@ -1,24 +1,24 @@
 {
-  "date": "2026-11-30",
-  "date_cn": "2026年11月30日",
-  "weekday": "星期一",
+  "date": "2026-12-01",
+  "date_cn": "2026年12月1日",
+  "weekday": "星期二",
   "solar_term": "小雪",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "17°C",
-    "desc": "Smoky haze",
-    "humidity": "56%",
+    "temp": "20°C",
+    "desc": "Smog",
+    "humidity": "64%",
     "wind": "8 km/h",
     "high": "23°C",
-    "low": "12°C"
+    "low": "13°C"
   },
   "poem": {
-    "text": "墙角数枝梅，凌寒独自开。",
-    "author": "王安石《梅花》"
+    "text": "忽如一夜春风来，千树万树梨花开。",
+    "author": "岑参《白雪歌送武判官归京》"
   },
   "sentence": "虹藏不见，天气上升，江城的冬日阳光格外珍贵。",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-11-30 04:03:10"
+  "generated_at": "2026-12-01 11:38:14"
 }
