@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-02",
-  "date_cn": "2026年12月2日",
-  "weekday": "星期三",
+  "date": "2026-12-03",
+  "date_cn": "2026年12月3日",
+  "weekday": "星期四",
   "solar_term": "小雪",
   "season": "冬",
   "weather": {
     "city": "武汉",
     "temp": "16°C",
-    "desc": "Patchy rain nearby",
-    "humidity": "93%",
-    "wind": "4 km/h",
-    "high": "21°C",
+    "desc": "Mist",
+    "humidity": "87%",
+    "wind": "8 km/h",
+    "high": "22°C",
     "low": "15°C"
   },
   "poem": {
-    "text": "寒雨连江夜入吴，平明送客楚山孤。",
-    "author": "王昌龄《芙蓉楼送辛渐》"
+    "text": "千山鸟飞绝，万径人踪灭。",
+    "author": "柳宗元《江雪》"
   },
   "sentence": "虹藏不见，天气上升，江城的冬日阳光格外珍贵。",
-  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-02 18:04:25"
+  "generated_at": "2026-12-03 22:01:58"
 }
