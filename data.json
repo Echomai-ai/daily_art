@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-07",
-  "date_cn": "2026年12月7日",
-  "weekday": "星期一",
+  "date": "2026-12-08",
+  "date_cn": "2026年12月8日",
+  "weekday": "星期二",
   "solar_term": "大雪",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "8°C",
-    "desc": "Patchy rain nearby",
-    "humidity": "79%",
+    "temp": "4°C",
+    "desc": "Light drizzle",
+    "humidity": "84%",
     "wind": "20 km/h",
-    "high": "11°C",
-    "low": "5°C"
+    "high": "5°C",
+    "low": "4°C"
   },
   "poem": {
     "text": "寒雨连江夜入吴，平明送客楚山孤。",
@@ -20,5 +20,5 @@
   "sentence": "至此而雪盛，虽未必有雪，寒意已深入骨髓。",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-07 04:06:51"
+  "generated_at": "2026-12-08 08:04:59"
 }
