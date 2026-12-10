@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-09",
-  "date_cn": "2026年12月9日",
-  "weekday": "星期三",
+  "date": "2026-12-10",
+  "date_cn": "2026年12月10日",
+  "weekday": "星期四",
   "solar_term": "大雪",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "4°C",
-    "desc": "Patchy rain nearby",
-    "humidity": "75%",
-    "wind": "15 km/h",
-    "high": "5°C",
+    "temp": "8°C",
+    "desc": "Smoky haze",
+    "humidity": "53%",
+    "wind": "4 km/h",
+    "high": "9°C",
     "low": "2°C"
   },
   "poem": {
-    "text": "寒雨连江夜入吴，平明送客楚山孤。",
-    "author": "王昌龄《芙蓉楼送辛渐》"
+    "text": "墙角数枝梅，凌寒独自开。",
+    "author": "王安石《梅花》"
   },
   "sentence": "至此而雪盛，虽未必有雪，寒意已深入骨髓。",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-09 07:34:06"
+  "generated_at": "2026-12-10 11:10:36"
 }
