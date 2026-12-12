@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-11",
-  "date_cn": "2026年12月11日",
-  "weekday": "星期五",
+  "date": "2026-12-12",
+  "date_cn": "2026年12月12日",
+  "weekday": "星期六",
   "solar_term": "大雪",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "9°C",
-    "desc": "Smog",
-    "humidity": "64%",
-    "wind": "9 km/h",
-    "high": "11°C",
-    "low": "7°C"
+    "temp": "6°C",
+    "desc": "Light rain",
+    "humidity": "91%",
+    "wind": "12 km/h",
+    "high": "7°C",
+    "low": "5°C"
   },
   "poem": {
-    "text": "千山鸟飞绝，万径人踪灭。",
-    "author": "柳宗元《江雪》"
+    "text": "寒雨连江夜入吴，平明送客楚山孤。",
+    "author": "王昌龄《芙蓉楼送辛渐》"
   },
   "sentence": "至此而雪盛，虽未必有雪，寒意已深入骨髓。",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-11 11:57:45"
+  "generated_at": "2026-12-12 12:14:26"
 }
