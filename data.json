@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-14",
-  "date_cn": "2026年12月14日",
-  "weekday": "星期一",
+  "date": "2026-12-15",
+  "date_cn": "2026年12月15日",
+  "weekday": "星期二",
   "solar_term": "大雪",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "4°C",
-    "desc": "Overcast ",
-    "humidity": "69%",
-    "wind": "19 km/h",
-    "high": "4°C",
-    "low": "1°C"
+    "temp": "-1°C",
+    "desc": "Heavy snow",
+    "humidity": "90%",
+    "wind": "14 km/h",
+    "high": "2°C",
+    "low": "-1°C"
   },
   "poem": {
-    "text": "千山鸟飞绝，万径人踪灭。",
-    "author": "柳宗元《江雪》"
+    "text": "梅须逊雪三分白，雪却输梅一段香。",
+    "author": "卢梅坡《雪梅》"
   },
   "sentence": "至此而雪盛，虽未必有雪，寒意已深入骨髓。",
-  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-14 10:35:43"
+  "generated_at": "2026-12-15 16:35:15"
 }
