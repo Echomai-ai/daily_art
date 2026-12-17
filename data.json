@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-16",
-  "date_cn": "2026年12月16日",
-  "weekday": "星期三",
+  "date": "2026-12-17",
+  "date_cn": "2026年12月17日",
+  "weekday": "星期四",
   "solar_term": "大雪",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "-0°C",
-    "desc": "Smoky haze",
-    "humidity": "87%",
+    "temp": "-1°C",
+    "desc": "Mist",
+    "humidity": "95%",
     "wind": "4 km/h",
-    "high": "-0°C",
+    "high": "2°C",
     "low": "-3°C"
   },
   "poem": {
@@ -20,5 +20,5 @@
   "sentence": "至此而雪盛，虽未必有雪，寒意已深入骨髓。",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-16 10:07:55"
+  "generated_at": "2026-12-17 03:07:23"
 }
