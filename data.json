@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-17",
-  "date_cn": "2026年12月17日",
-  "weekday": "星期四",
+  "date": "2026-12-18",
+  "date_cn": "2026年12月18日",
+  "weekday": "星期五",
   "solar_term": "大雪",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "-1°C",
-    "desc": "Mist",
-    "humidity": "95%",
-    "wind": "4 km/h",
-    "high": "2°C",
-    "low": "-3°C"
+    "temp": "2°C",
+    "desc": "Patchy rain nearby",
+    "humidity": "90%",
+    "wind": "14 km/h",
+    "high": "3°C",
+    "low": "2°C"
   },
   "poem": {
-    "text": "墙角数枝梅，凌寒独自开。",
-    "author": "王安石《梅花》"
+    "text": "寒雨连江夜入吴，平明送客楚山孤。",
+    "author": "王昌龄《芙蓉楼送辛渐》"
   },
   "sentence": "至此而雪盛，虽未必有雪，寒意已深入骨髓。",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-17 03:07:23"
+  "generated_at": "2026-12-18 02:00:03"
 }
