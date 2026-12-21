@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-20",
-  "date_cn": "2026年12月20日",
-  "weekday": "星期日",
-  "solar_term": "大雪",
+  "date": "2026-12-21",
+  "date_cn": "2026年12月21日",
+  "weekday": "星期一",
+  "solar_term": "冬至",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "-2°C",
-    "desc": "Smoky haze",
-    "humidity": "78%",
-    "wind": "9 km/h",
-    "high": "5°C",
-    "low": "-2°C"
+    "temp": "-0°C",
+    "desc": "Smog",
+    "humidity": "85%",
+    "wind": "4 km/h",
+    "high": "6°C",
+    "low": "-1°C"
   },
   "poem": {
-    "text": "忽如一夜春风来，千树万树梨花开。",
-    "author": "岑参《白雪歌送武判官归京》"
+    "text": "墙角数枝梅，凌寒独自开。",
+    "author": "王安石《梅花》"
   },
-  "sentence": "至此而雪盛，虽未必有雪，寒意已深入骨髓。",
+  "sentence": "日短之至，阳气始生，武汉人该吃饺子了。",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-20 01:44:57"
+  "generated_at": "2026-12-21 01:55:59"
 }
