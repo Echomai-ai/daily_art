@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-22",
-  "date_cn": "2026年12月22日",
-  "weekday": "星期二",
+  "date": "2026-12-23",
+  "date_cn": "2026年12月23日",
+  "weekday": "星期三",
   "solar_term": "冬至",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "3°C",
-    "desc": "Smoky haze",
-    "humidity": "78%",
-    "wind": "6 km/h",
-    "high": "8°C",
-    "low": "1°C"
+    "temp": "7°C",
+    "desc": "Smog",
+    "humidity": "65%",
+    "wind": "5 km/h",
+    "high": "10°C",
+    "low": "5°C"
   },
   "poem": {
-    "text": "千山鸟飞绝，万径人踪灭。",
-    "author": "柳宗元《江雪》"
+    "text": "墙角数枝梅，凌寒独自开。",
+    "author": "王安石《梅花》"
   },
   "sentence": "日短之至，阳气始生，武汉人该吃饺子了。",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-22 03:44:22"
+  "generated_at": "2026-12-23 03:11:59"
 }
