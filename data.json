@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-25",
-  "date_cn": "2026年12月25日",
-  "weekday": "星期五",
+  "date": "2026-12-26",
+  "date_cn": "2026年12月26日",
+  "weekday": "星期六",
   "solar_term": "冬至",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "6°C",
+    "temp": "1°C",
     "desc": "Smoky haze",
-    "humidity": "40%",
-    "wind": "22 km/h",
-    "high": "8°C",
-    "low": "2°C"
+    "humidity": "46%",
+    "wind": "12 km/h",
+    "high": "5°C",
+    "low": "-1°C"
   },
   "poem": {
-    "text": "墙角数枝梅，凌寒独自开。",
-    "author": "王安石《梅花》"
+    "text": "千山鸟飞绝，万径人踪灭。",
+    "author": "柳宗元《江雪》"
   },
   "sentence": "日短之至，阳气始生，武汉人该吃饺子了。",
-  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-25 02:56:55"
+  "generated_at": "2026-12-26 02:50:19"
 }
