@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-30",
-  "date_cn": "2026年12月30日",
-  "weekday": "星期三",
+  "date": "2026-12-31",
+  "date_cn": "2026年12月31日",
+  "weekday": "星期四",
   "solar_term": "冬至",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "9°C",
+    "temp": "8°C",
     "desc": "Smoky haze",
-    "humidity": "58%",
-    "wind": "5 km/h",
-    "high": "13°C",
-    "low": "7°C"
+    "humidity": "55%",
+    "wind": "15 km/h",
+    "high": "11°C",
+    "low": "5°C"
   },
   "poem": {
-    "text": "千山鸟飞绝，万径人踪灭。",
-    "author": "柳宗元《江雪》"
+    "text": "忽如一夜春风来，千树万树梨花开。",
+    "author": "岑参《白雪歌送武判官归京》"
   },
   "sentence": "日短之至，阳气始生，武汉人该吃饺子了。",
-  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-30 03:21:19"
+  "generated_at": "2026-12-31 03:31:13"
 }
