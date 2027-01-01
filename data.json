@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-31",
-  "date_cn": "2026年12月31日",
-  "weekday": "星期四",
+  "date": "2027-01-01",
+  "date_cn": "2027年1月1日",
+  "weekday": "星期五",
   "solar_term": "冬至",
   "season": "冬",
   "weather": {
     "city": "武汉",
-    "temp": "8°C",
-    "desc": "Smoky haze",
-    "humidity": "55%",
-    "wind": "15 km/h",
-    "high": "11°C",
-    "low": "5°C"
+    "temp": "3°C",
+    "desc": "Cloudy ",
+    "humidity": "45%",
+    "wind": "16 km/h",
+    "high": "6°C",
+    "low": "1°C"
   },
   "poem": {
     "text": "忽如一夜春风来，千树万树梨花开。",
@@ -20,5 +20,5 @@
   "sentence": "日短之至，阳气始生，武汉人该吃饺子了。",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "image_source": "wikimedia",
-  "generated_at": "2026-12-31 03:31:13"
+  "generated_at": "2027-01-01 03:39:13"
 }
